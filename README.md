@@ -8,7 +8,9 @@ licence.
 duomenys, atpažinimas, sintezė, tarimas ir programos. Prie kiekvieno įrašo — autorius ir licencija.*
 
 Curated by Robertas and Claude (Anthropic). Some entries are our own; they are marked **(ours)** so you can weigh them
-accordingly. Corrections and additions are welcome: open an issue or a pull request.
+accordingly. Corrections and additions are welcome: open an issue or a pull request. The models and datasets are also
+gathered in a Hugging Face collection:
+[Open Lithuanian speech](https://huggingface.co/collections/RobertasTa/open-lithuanian-speech-6ae9c4eafc90527f3e632c68).
 
 ## Contents
 
@@ -46,8 +48,8 @@ accordingly. Corrections and additions are welcome: open an issue or a pull requ
     for Home Assistant ([GitHub](https://github.com/RobertasTa/lt-ausys)).
   - GGUF builds: [Ezomas/kmynas-parakeet-lt-v4-gguf](https://huggingface.co/Ezomas/kmynas-parakeet-lt-v4-gguf),
     [DeimantasLT/kmynas-pipiras-gguf](https://huggingface.co/DeimantasLT/kmynas-pipiras-gguf).
-- [Paprika](https://huggingface.co/kristijonas/paprika-whisper-lt-v3) — Kristijonas Jakubsonas. Whisper large-v3 fine-tuned
-  for Lithuanian. CC BY 4.0.
+- [Paprika](https://huggingface.co/kristijonas/paprika-whisper-lt-v3) — Kristijonas Jakubsonas. Whisper large-v3-turbo
+  fine-tuned for Lithuanian (built on svogunas's whisper-large-v3-turbo-lt). CC BY 4.0.
   - Conversions: [CTranslate2 int8](https://huggingface.co/RobertasTa/paprika-whisper-lt-v3-ct2-int8) **(ours)**,
     [ONNX](https://huggingface.co/aztekvisur/paprika-whisper-lt-v3-onnx),
     [MLX](https://huggingface.co/internetworks/paprika-whisper-lt-v3-mlx).
