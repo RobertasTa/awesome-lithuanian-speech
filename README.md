@@ -44,8 +44,9 @@ gathered in a Hugging Face collection:
 
 - [kmynas-parakeet-lt-v4](https://huggingface.co/kristijonas/kmynas-parakeet-lt-v4) — Kristijonas Jakubsonas. NVIDIA
   Parakeet-TDT 0.6B v3 fine-tuned on LIEPA-3. Very fast, also on a CPU. CC BY 4.0.
-  - [LT_ausys](https://huggingface.co/RobertasTa/lt-ausys) **(ours)** — kmynas as ONNX int8 for CPUs, with a Wyoming server
-    for Home Assistant ([GitHub](https://github.com/RobertasTa/lt-ausys)).
+  - [LT_ausys](https://huggingface.co/RobertasTa/lt-ausys) **(ours)** — kmynas as ONNX int8 for CPUs until 2026-11-15 (still
+    there as revision `v1-kmynas`; since then a different model), with a Wyoming server for Home Assistant
+    ([GitHub](https://github.com/RobertasTa/lt-ausys)).
   - GGUF builds: [Ezomas/kmynas-parakeet-lt-v4-gguf](https://huggingface.co/Ezomas/kmynas-parakeet-lt-v4-gguf),
     [DeimantasLT/kmynas-pipiras-gguf](https://huggingface.co/DeimantasLT/kmynas-pipiras-gguf).
 - [Paprika](https://huggingface.co/kristijonas/paprika-whisper-lt-v3) — Kristijonas Jakubsonas. Whisper large-v3-turbo
@@ -136,7 +137,7 @@ Word error rate (lower is better) on the same PC and with the same text normalis
 |---|---|---|---|
 | Ąžuolas (Whisper), beam 5 | **9.0 %** | **15.3 %** | 4.3 s |
 | Ąžuolas (Qwen), beam 5 | 9.8 % | 17.2 % | 3.4 s |
-| kmynas v4 (LT_ausys is its int8 ONNX) | 10.6 % | 18.1 % | **0.2 s** |
+| kmynas v4 (LT_ausys until 2026-11-15) | 10.6 % | 18.1 % | **0.2 s** |
 | Paprika, beam 5 | 11.9 % | 23.2 % | 2.8 s |
 | Whisper large-v3 (general), beam 5 | 24.2 % | 49.5 % | — |
 
