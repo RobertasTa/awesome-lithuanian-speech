@@ -79,8 +79,8 @@ They work, but a Lithuanian fine-tune is usually far more accurate (see [Benchma
 
 - [Reginutė](https://huggingface.co/RobertasTa/lt_LT-reginute1-medium) **(ours)** — Piper voice trained on the LIEPA studio
   recordings; the first Lithuanian voice in the official
-  [Piper catalogue](https://huggingface.co/rhasspy/piper-voices/tree/main/lt/lt_LT). Works in Home Assistant through a
-  Wyoming server. CC BY 4.0 ([GitHub](https://github.com/RobertasTa/reginute)).
+  [Piper catalogue](https://huggingface.co/rhasspy/piper-voices/tree/main/lt/lt_LT). Speaks in the Home Assistant Piper
+  add-on since 2.5.5 (2026-12-04, Piper 1.9.0). CC BY 4.0 ([GitHub](https://github.com/RobertasTa/reginute)).
 - [Ingutė](https://huggingface.co/RobertasTa/lt_LT-ingute-medium) **(ours)** — second Piper voice, grown from Reginutė.
   NewGenLTU OpenRAIL-D ([GitHub](https://github.com/RobertasTa/ingute)).
 - [eSpeak NG](https://github.com/espeak-ng/espeak-ng) — Lithuanian included; robotic, but runs everywhere and supplies the
@@ -117,7 +117,8 @@ All of these run offline.
 - [Speakerphone Assist](https://robertasta.github.io/speakerphone-assist/) **(ours)** — a USB conference speakerphone as a
   Home Assistant voice satellite. GPL-3.0.
 - [Home Assistant](https://www.home-assistant.io/voice_control/) — local voice control; Lithuanian commands are supported.
-  With Piper (Reginutė, Ingutė) and a Wyoming speech-to-text server (for example LT_ausys) it runs in Lithuanian at home.
+  Since 2026-12-04 its own add-ons run it in Lithuanian at home: Piper (2.5.5) speaks with Reginutė or Ingutė, Whisper
+  (3.7.0) hears with LT_ausys.
 
 ## Runtimes
 
